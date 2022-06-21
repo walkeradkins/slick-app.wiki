@@ -21,7 +21,7 @@
 - Logged-in users can edit messages that they have sent.
 - Logged-in users can delete messages that they have sent.
 
-## Teams or multi-person DM
+## Multi-person DM
 - Logged-in users can create and send a direct message to multiple users.
 - Logged-in users can view all the direct messages they have received and sent.
 - Logged-in users can edit messages that they have sent.
@@ -30,3 +30,6 @@
 ## Bonus Features
 - Search Messages
 - Notifications
+- Images
+- Emojis 
+- Teams 
