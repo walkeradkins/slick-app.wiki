@@ -32,9 +32,22 @@
             -  So that I can easily log out to keep my information secure
 
 ### Channels
+
+## Create Channels
 * As a logged-in user, I want to be able to create new channel
+  * Logged-in user can create new channel by clicking on "Add Channel" button
   * Upon clicking on "Add New Channel" button, a modal will appear and user can provide channel's title and its description.
-    * Logged-in user can't submit
+    * "Create Channel" button won't work if the logged-in user doesn't fill out channel's title
+
+## View Channels
+* As a logged-in user, I want to view the channel that I join and the posts in other channel created by other users
+  * Logged-in user can see the channel that he is joined on the channel's navigation list
+  * At the very bottom of channel's navigation list, logged-in user will see "Brose Channel" button. When the user click on that button, it will lead them to a new page of all the channels. Logged-in user will have the option to join the channel with the "Join" button.
+
+## Edit or Delete Channels
+* As a logged-in user, I want to be able to edit or delete channel
+  * Only channel owner can edit or delete channels' title and description
+  * When channel owners click on "edit channel" button, a modal will pop up and it allows them to update channel's name and description
 
 
 # Messaging
