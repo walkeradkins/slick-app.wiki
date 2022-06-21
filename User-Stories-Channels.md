@@ -31,7 +31,7 @@
         - I can log out of my account and be redirected to ***Slick's*** splash page
             -  So that I can easily log out to keep my information secure
 
-### Channels
+# Channels
 
 ## Create Channels
 * As a logged-in user, I want to be able to create new channel
