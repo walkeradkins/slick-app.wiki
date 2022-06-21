@@ -1,7 +1,7 @@
 # Users
 
 ## Sign Up
- - As an unregistered and unauthorized user, I want to be able to sign up for the website via sign-up form:
+ - As an unregistered and unauthorized user, I want to be able to sign up for ***Slick*** via sign-up form:
     - When I'm on the `/signup` page:
         - I would like to be able to enter my email, first name, last name, and preferred password on a clear laid out form
         - I would like for ***Slick*** to log me in upon a successful completion of the sign-up form
