@@ -1,3 +1,36 @@
+# Users
+
+## Sign Up
+ - As an unregistered and unauthorized user, I want to be able to sign up for the website via sign-up form:
+    - When I'm on the `/signup` page:
+        - I would like to be able to enter my email, first name, last name, and preferred password on a clear laid out form
+        - I would like for ***Slick*** to log me in upon a successful completion of the sign-up form
+    - When I enter invalid data onto the sign-up form:
+        - I would like ***Slick*** to inform me of the validations I have failed to pass, and repopulate the form with my valid entries (except for my password)
+        - This way I can refill the invalid fields while also not having to refill the valid fields
+
+## Log in
+- As a register and unauthorized user, I want to be able to log into ***Slick*** via a log-in form page:
+    - When on the `/login` page:
+        - I would like to able to enter my email and password on a clear laid out form
+        - I would like for ***Slick*** to log me in upon successful completion of the log-in form
+    - When I enter invalid data onto the log-in form:
+        - I would like ***Slick*** to inform me of the validations I have failed to pass, and repopulate the form with my valid entries
+        - This way I can refill the invalid fields while also not having to refill the valid fields
+
+## Demo User
+- As an unregister and unauthorized user, I would like an easy to find and clear button on the `/login` page to allow me to visit and access ***Slick*** as a guest without signing up or logging in.
+    - When I'm on the `/login` page:
+        - I can click on a Demo User button to log me into ***Slick*** and allow me access as a normal user
+            - So that I can test the site's features and functionality without needing to stop and enter credentials
+            - Demo user's credentials will be different upon multiple users accessing the site to avoid live chat issues
+
+## Log out
+- As a logged in user, I want to log out via an easy to find log out button located in the navigation bar inside the dropdown that appears when clicking on the user's profile image
+    - While on any page of ***Slick***:
+        - I can log out of my account and be redirected to ***Slick's*** splash page
+            -  So that I can easily log out to keep my information secure
+
 ### Channels
 * As a logged-in user, I want to be able to create new channel
   * Upon clicking on "Add New Channel" button, a modal will appear and user can provide channel's title and its description.
