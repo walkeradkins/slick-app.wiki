@@ -49,6 +49,28 @@
   * Only channel owner can edit or delete channels' title and description
   * When channel owners click on "edit channel" button, a modal will pop up and it allows them to update channel's name and description
 
+# Direct Messaging
+
+## Create Direct Message
+* As a logged-in user, I want to be able to create new direct message(DM)
+  * Logged-in user can create a new DM by clicking on "Open a new DM" button
+  * Upon clicking on "Open a new DM" button, a modal will appear and the user can search other user/s to send a direct message to.
+* As a logged-in user I want to create a message in the DM chat room by filling out the chat field and press send
+    * "Open an new dm" button won't work if the logged-in user doesn't specify who the direct message is going to
+
+## View DMs
+* As a logged-in user, I want to view all DM chat rooms that I am apart of and be able to view all the chats for the specific room.
+  * Logged-in user can see the DM chat rooms that they are apart of on the side navigation bar under "Direct Messages"
+* As a logged-in user, I want to view all members of a specific chat room displayed under "Direct Messages" in the side navigation bar
+
+## Edit or Delete DMs
+* As a logged-in user, I want to be able to edit or delete DM chat rooms and DMs
+  * Only the user who created the DM chat room can edit or delete the room's members or the room itself
+    * When the room's owner clicks the "Edit" button a model will appear where that user can add or remove members from the chat room, or delete the room entirely with the delete button
+  * In a chat room, only the owner of the specific chat can choose to edit or delete that chat
+    * In the chat feed when a user hovers over his own post, buttons for "Edit" and "Delete" should appear
+    * The owner can choose to edit a post and changes it's contents and when submitted the post will reflect the changes with the text "(edited)" added to the end of the post
+    * The owner can choose to delete a post and remove that chat from the chat room
 
 # Messaging
 ## Create Messages
