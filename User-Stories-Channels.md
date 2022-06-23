@@ -75,3 +75,10 @@
         - I can click an delete button associated with that message.  I will be prompted with a confirmation message and a submit button before deletion.
             - So that I can remove messages that are no longer relavant or inappropriate.
 
+# Search (bonus feature)
+- As a logged in user, I want to be anle to search any of the messages in any channels
+   - When I search the message on my search bar:
+       - It should lead to a new message and it will display channels that contain the messages that I am looking for
+       - When I click on the display result, I should be redirected back to that channel which displays that specific message 
+
+
