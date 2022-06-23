@@ -67,11 +67,11 @@
 ## Edit or Delete DMs
 * As a logged-in user, I want to be able to edit or delete DM chat rooms and DMs
   * Only the user who created the DM chat room can edit or delete the room's members or the room itself
-    * When the room's owner clicks the "Edit" button a model will appear where that user can add or remove members from the chat room, or delete the room entirely with the delete button
-  * In a chat room, only the owner of the specific chat can choose to edit or delete that chat
-    * In the chat feed when a user hovers over his own post, buttons for "Edit" and "Delete" should appear
-    * The owner can choose to edit a post and changes it's contents and when submitted the post will reflect the changes with the text "(edited)" added to the end of the post
-    * The owner can choose to delete a post and remove that chat from the chat room
+  * When the room's owner clicks the "Edit" button a model will appear where that user can add or remove members from the chat room, or delete the room entirely with the delete button
+* In a chat room, only the owner of the specific chat can choose to edit or delete that chat
+  * In the chat feed when a user hovers over his own post, buttons for "Edit" and "Delete" should appear
+  * The owner can choose to edit a post and changes it's contents and when submitted the post will reflect the changes with the text "(edited)" added to the end of the post
+  * The owner can choose to delete a post and remove that chat from the chat room
 
 # Messaging
 ## Create Messages
