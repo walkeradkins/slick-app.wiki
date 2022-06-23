@@ -30,7 +30,7 @@
 | column name | column type | constraints |
 |-------------|-------------|-------------|
 | id | integer | not null, primary key |
-| content | text | not null |
+| content | varchar(2000) | not null |
 | owner_id | integer | not null |
 | channel_id | integer | not null |
 | created_at | timestamp | not null |
